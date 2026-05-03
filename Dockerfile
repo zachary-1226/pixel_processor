@@ -1,5 +1,5 @@
 # 第一阶段：构建阶段，使用轻量级的 Go 官方镜像
-FROM golang:1.24.3-alpine AS builder
+FROM golang:1.26.2-alpine AS builder
 
 # 安装构建可能需要的系统级基础工具
 RUN apk add --no-cache git gcc musl-dev
